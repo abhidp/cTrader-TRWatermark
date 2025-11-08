@@ -1,0 +1,29 @@
+# Build artifacts
+
+bin/
+obj/
+*.algo
+
+# User-specific / editor
+
+.idea/
+*.user
+*.suo
+*.userprefs
+
+# OS junk
+
+.DS_Store
+Thumbs.db
+
+# Temporary or cache
+
+*.log
+*.tmp
+*.cache
+
+# Backup
+
+*.bak
+*.old
+*.orig
